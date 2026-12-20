@@ -1,0 +1,25 @@
+{
+  "name": "@nabedra/cli",
+  "version": "0.1.0-dev.0",
+  "description": "Command-line client for the Nabedra platform",
+  "license": "MIT",
+  "type": "module",
+  "repository": "github:nabedra/cli",
+  "bin": {
+    "nabedra": "dist/cli.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "npm run build && node --test test/*.test.mjs"
+  },
+  "devDependencies": {
+    "@types/node": "22.15.30",
+    "typescript": "5.9.3"
+  }
+}
